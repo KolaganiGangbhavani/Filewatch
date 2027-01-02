@@ -1,0 +1,3 @@
+{
+  "ignore": ["*.tmp", ".git", "__pycache__", "filewatch.log"]
+}

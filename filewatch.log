@@ -1,0 +1,6 @@
+2026-12-31 13:45:22,104 - MODIFIED: test_folder\file1.txt
+2026-12-31 13:46:37,151 - ADDED: test_folder\newfile.txt
+2026-12-31 13:47:27,190 - DELETED: test_folder\newfile.txt
+2026-12-31 13:55:46,121 - MODIFIED: test_folder\file3.txt
+2026-12-31 13:56:06,158 - ADDED: test_folder\NEWFILE.TXT
+2026-12-31 13:56:16,165 - DELETED: test_folder\NEWFILE.TXT
